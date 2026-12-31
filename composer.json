@@ -15,11 +15,9 @@
     }
   ],
   "require": {
-    "silverstripe/cms": "^4 | ^5",
     "dnadesign/silverstripe-elemental": "*",
-    "biffbangpow/silverstripe-element-spacing": "^1",
-    "biffbangpow/silverstripe-cta-extension": "^1",
-    "biffbangpow/silverstripe-sortable-extension": "^2"
+    "biffbangpow/silverstripe-cta-extension": "^2",
+    "biffbangpow/silverstripe-sortable-extension": "^3"
   },
   "autoload": {
     "psr-4": {
